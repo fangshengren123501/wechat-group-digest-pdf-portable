@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信群聊精华 PDF"
+  short_description: "Turn WeChat group chats into shareable digest PDFs"
+  default_prompt: "用 $wechat-group-digest-pdf 整理我提供的群聊，生成群成员可以直接查看的精华 PDF。"
